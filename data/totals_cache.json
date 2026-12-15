@@ -561,5 +561,9 @@
   "industry_l3||数字芯片设计": 50,
   "concept||WiFi 6": 58,
   "industry_l3||输变电设备": 59,
-  "industry_l3||工程机械Ⅲ": 36
+  "industry_l3||工程机械Ⅲ": 36,
+  "industry_l3||药店": 8,
+  "industry_l3||半导体材料": 30,
+  "industry_l3||其他黑色家电": 6,
+  "concept||国家大基金持股": 53
 }
