@@ -4,7 +4,7 @@
   "query": "上升途中 所属同花顺行业 所属概念 成交额 近45日最大涨幅",
   "source": "同花顺问财 iwencai（口径：上升途中 → 上升通道）",
   "strategy": "uptrend",
-  "fetched_at": "2026-12-22 01:06:34",
+  "fetched_at": "2026-12-22 04:44:06",
   "count": 47,
   "stocks": [
     {
